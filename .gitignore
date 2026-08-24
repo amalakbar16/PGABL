@@ -1,0 +1,76 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.key
+*.pem
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS Specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large Datasets & Files
+alpaca-gpt4-indonesia.csv
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+
+# PDF Documents / Knowledge Base Data (Jika ukuran sangat besar / sensitif)
+# Knowledge RAG/
+*.pdf
+
+# Model Checkpoints, Weights & LoRA Adapters (Model AI berukuran besar)
+checkpoints/
+models/
+lora_output/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+*.h5
+
+# Vector Database Indices (Chroma, FAISS, Qdrant, dll)
+chroma_db/
+chroma_data/
+*.faiss
+*.index
+*.sqlite3
+
+# Log & Temporary files
+*.log
+logs/
+temp/
+tmp/
+*.zip
+*.tar.gz
+*.tar
+submission_*.zip
